@@ -2,4 +2,4 @@
 
 Nişan davetiyesi.
 
-**Site:** https://mantisdigital54.github.io/davetiye/
+**Site:** https://firdevs-ahmed.github.io/
