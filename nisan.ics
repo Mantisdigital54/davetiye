@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Firdevs ve Ahmed Hulusi//Nisan//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nisan-20270131@firdevs-ahmed-hulusi
+DTSTAMP:20261225T200000Z
+DTSTART:20270131T103000Z
+DTEND:20270131T130000Z
+SUMMARY:Firdevs & Ahmed Hulusi - Nişan
+LOCATION:Deniz Yıldızı Davet Evi\, Silahtarağa Mah. Altınordu Cad. No
+ : 89 A\, Eyüpsultan / İstanbul
+DESCRIPTION:Yol tarifi: https://maps.app.goo.gl/p8zUoGD9tNqgD7sy7
+END:VEVENT
+END:VCALENDAR
